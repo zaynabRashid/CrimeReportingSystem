@@ -1,0 +1,7 @@
+C:\Users\User\Desktop\crime project\CrimeReportingSystem\CrimeReportingSystem\bin\Debug\CrimeReportingSystem.exe.config
+C:\Users\User\Desktop\crime project\CrimeReportingSystem\CrimeReportingSystem\bin\Debug\CrimeReportingSystem.exe
+C:\Users\User\Desktop\crime project\CrimeReportingSystem\CrimeReportingSystem\bin\Debug\CrimeReportingSystem.pdb
+C:\Users\User\Desktop\crime project\CrimeReportingSystem\CrimeReportingSystem\obj\Debug\CrimeReportingSystem.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\crime project\CrimeReportingSystem\CrimeReportingSystem\obj\Debug\CrimeReportingSystem.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\crime project\CrimeReportingSystem\CrimeReportingSystem\obj\Debug\CrimeReportingSystem.exe
+C:\Users\User\Desktop\crime project\CrimeReportingSystem\CrimeReportingSystem\obj\Debug\CrimeReportingSystem.pdb
